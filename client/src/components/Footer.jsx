@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 import { Feather, ArrowUpRight } from "lucide-react";
 
@@ -36,7 +37,7 @@ function Footer() {
             </div>
 
             <div className="footer-bottom">
-                <span>© {new Date().getFullYear()} BlogSphere. All rights reserved.</span>
+                <span>&copy; {new Date().getFullYear()} BlogSphere. All rights reserved.</span>
                 <span>Made for the love of stories.</span>
             </div>
         </footer>
